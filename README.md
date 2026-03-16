@@ -2,6 +2,8 @@
 
 A bash script for analyzing nginx access logs. Shows top statistics by IP, path, status code, and user agent.
 
+> Project idea and requirements taken from [roadmap.sh](https://roadmap.sh/projects/nginx-log-analyser).
+
 ## Requirements
 
 - bash
@@ -11,7 +13,7 @@ A bash script for analyzing nginx access logs. Shows top statistics by IP, path,
 ## Usage
 
 ```bash
-./analyzer.sh [options] <log_file>
+./nginx_log_analyzer.sh [options] <log_file>
 ```
 
 ### Options
